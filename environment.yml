@@ -12,6 +12,7 @@ dependencies:
   - matplotlib
   - pandas
   - beautifulsoup4
+  - requests
   - pip
   - pip:
       - pyzmq==26.4.0

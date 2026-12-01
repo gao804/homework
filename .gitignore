@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .env
+
+HW05/mobydick.txt
+HW05/part-*
+HW05/x??
