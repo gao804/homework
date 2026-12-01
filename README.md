@@ -1,6 +1,6 @@
 # homework
 
-高琴（20244080227）的 Python 作业，包含 EXP01、HW01、EXP02、HW02 的完整 Notebook、中文解题说明和实际运行结果。
+高琴（20244080227）的 Python 作业，包含 EXP01、HW01、EXP02、HW02、EXP03、HW03 的完整 Notebook、中文解题说明和实际运行结果。
 
 ## 作业文件
 
@@ -10,8 +10,10 @@
 | HW01 | [20244080227_高琴_hw01.ipynb](HW01/20244080227_高琴_hw01.ipynb) | 简单函数、欧几里得算法、欧拉数近似、整数幂判断 |
 | EXP02 | [20244080227_高琴_exp02.ipynb](EXP02/20244080227_高琴_exp02.ipynb) | NumPy 数组与索引、随机抽样与缺失值、SciPy 与 Matplotlib、pandas |
 | HW02 | [20244080227_高琴_hw02.ipynb](HW02/20244080227_高琴_hw02.ipynb) | 字符串与列表函数、元组表示向量和矩阵、Vector 类 |
+| EXP03 | [20244080227_高琴_exp03.ipynb](EXP03/20244080227_高琴_exp03.ipynb) | 正则表达式基础匹配、分组与回溯引用、BeautifulSoup 解析 HTML |
+| HW03 | [20244080227_高琴_hw03.ipynb](HW03/20244080227_高琴_hw03.ipynb) | Wigner 矩阵与半圆定律、Conway 生命游戏、pandas 处理 iris 数据 |
 
-原题位于 [assignments](assignments/)。EXP01 的解析模块为 [student_utils.py](EXP01/student_utils.py)，输入及输出文件位于 [exp01_data](EXP01/exp01_data/)。
+原题位于 [assignments](assignments/)。EXP01 的解析模块为 [student_utils.py](EXP01/student_utils.py)，输入及输出文件位于 [exp01_data](EXP01/exp01_data/)。HW03 读取同目录的 [iris.csv](HW03/iris.csv)，并生成 [iris_corrected.csv](HW03/iris_corrected.csv)。
 
 ## 运行
 
@@ -41,6 +43,8 @@ conda run --no-capture-output -n homework python scripts/run_notebooks.py
 - EXP01：1 到 100 求和为 5050；6 条有效成绩、3 条无效记录；平均分 76.67，及格率 83.33%；无效记录行号为 8、9、10。
 - HW01：三组指定输入的 GCD 分别为 1、300、60；级数前 0、1、4 项分别为 0.0、1.0、约 2.666667。
 - GCD 额外与 `math.gcd` 对比了 -20 到 20 的全部数对；整数幂对底数 1 到 10、目标数 1 到 300 做了枚举对照；欧拉数近似检查了 0.1、0.001、0.000001、0.000000000001 四种误差要求。
+- EXP03：`\d+` 在给定文本上无匹配，`\s+` 匹配 6 处空白，`\bcat\b` 只匹配独立的 `cat`；`a|aa|aaa` 在 `"aaaa"` 上得到 4 个 `a`，`aaa|aa|a` 得到 `['aaa', 'a']`。
+- HW03：Wigner 矩阵特征值的 KS 统计量在 n = 100、200、500、1000 时分别约为 0.023、0.018、0.006、0.003，n 达到 500 左右半圆密度已能较好拟合。iris 共 150 行 6 列、3 种花卉；第 35、38 行按题目要求更正；`Petal.Ratio` 分组均值为 setosa 6.908、versicolor 3.243、virginica 2.781。
 - 运行记录中的机器指纹和 RUN_ID 由当前执行机器按题目公式生成，换电脑重新运行会改变，不是手写固定值。
 - EXP01 每次先重写输入文件和报告，再演示追加模式；反复运行不会累积重复报告内容。
 

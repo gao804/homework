@@ -15,7 +15,7 @@ def main():
         raise RuntimeError("Activate homework or use conda run -n homework.")
     root = Path(__file__).resolve().parents[1]
     notebooks = sorted(root.glob("*/*_*.ipynb"))
-    if len(notebooks) != 4:
+    if len(notebooks) != 6:
         raise RuntimeError(f"Expected 4 notebooks, found {len(notebooks)}")
     for path in notebooks:
         notebook = nbformat.read(path, as_version=4)
